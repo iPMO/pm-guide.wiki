@@ -1,0 +1,1 @@
+Open Source License. Feel free to use. If you need help contact thomas.krueger@cms.hu-berlin.de
